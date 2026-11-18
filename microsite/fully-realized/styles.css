@@ -1,0 +1,506 @@
+
+body {
+    font-family: "Instrument Sans";
+    margin: 0;
+    margin-left: 220px;
+    background-color: hsl(16, 93%, 39%);
+    color:#FFF1D7;
+}
+
+
+/* DESKTOP NAVBAR */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    padding: 30px 20px;
+    background: #FFF1D7;
+    z-index: 100;
+}
+
+.nav-title {
+    display: block;
+    writing-mode: vertical-rl;
+    color: #BF3707;
+    font-family: "Instrument Sans";
+    font-size: 96px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 25px;
+    text-decoration: none;
+    margin-bottom: 30px;
+}
+
+.contents ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contents a {
+    text-decoration: none;
+    color: #BF3707;
+    font-family: "Instrument Sans";
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.contents a:hover {
+    text-decoration: underline;
+}
+
+/* HIDE HAMBURGER ON DESKTOP */
+
+.controls {
+    display: none;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
+      width: 100%;
+    gap: 60px;
+        overflow: hidden;
+}
+
+h1 {
+    text-transform: uppercase;
+    font-size: 52px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.left {
+    grid-column: 1;
+    padding-left: 40px;
+}
+
+.right {
+    grid-column: 2;
+}
+
+.saozi-home {
+  display: inline-block;
+  width: 697px;
+  height: 704px;
+  position: relative;
+  right: -60px;
+  top: -30px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.saozi-home img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.saozi-home:hover img {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.saozi-caption {
+  display: block;
+  margin-top: 12px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(-15px);
+}
+
+.saozi-home:hover .saozi-caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.map img {
+    max-width: 400px;
+    overflow: hidden;
+    transition: transform 0.35s ease;
+}
+
+.map {
+    text-decoration: none;
+    color: inherit;  
+}
+
+.home-paragraph1 {
+    color: #FFF1D7;
+    font-family: "Instrument Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+    padding-bottom: 40px;
+}
+.home-paragraph2 {
+    color: #FFF1D7;
+    font-family: "Instrument Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+}
+
+p {
+    color: #FFF1D7;
+    font-family: "Instrument Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+    max-width: 60ch;
+}
+
+.guy-home {
+    width: 80px;
+    height: auto;
+}
+
+.header {
+      display: flex;
+  align-items: center;
+  gap: 12px; 
+}
+
+.map:hover {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.map-caption {
+  display: block;
+  margin-top: 12px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: left;
+  opacity: 0;
+  transform: translateY(-15px);
+
+}
+
+.map:hover .map-caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.shaanxi-map {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    box-sizing: border-box;
+    padding-top: 30px;
+}
+
+#info-right {
+    padding-top: 30px;
+    padding-right: 80px;
+}
+
+#dishes-left {
+    padding-left: 40px;
+}
+
+#dishes-right {
+    margin-top: 100px;
+    padding-left: 40px;
+}
+
+.dish {
+    position: relative;
+    width: 100%;
+    margin-bottom: 70px;
+}
+
+.dish img {
+    width: 65%;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.dish h3 {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    width: 100%;
+
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+
+    opacity: 0;
+    transform: translateY(10px);
+
+}
+
+/* Reveal title on hover */
+.dish:hover h3 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Slight image animation */
+.dish:hover img {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.h1-dish {
+    padding-bottom: 80px;
+}
+
+.recipe {
+    margin: 20px;
+}
+
+
+
+
+
+
+/*mobile*/
+
+@media screen and (max-width: 768px) {
+
+    body {
+        margin-left: 0;
+        padding-top: 65px;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    #drawer {
+        width: 100%;
+        position: relative;
+    }
+
+
+    .nav-header {
+        height: 65px;
+        padding: 0 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-sizing: border-box;
+    }
+
+    .nav-title {
+        writing-mode: horizontal-tb;
+        font-size: 30px;
+        letter-spacing: 5px;
+        margin: 0;
+    }
+
+    #drawer button.controls {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 28px;
+        height: 21px;
+        padding: 0;
+        border: none;
+        background: none;
+        cursor: pointer;
+    }
+
+    .controls span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background: #BF3707;
+        border-radius: 2px;
+    }
+
+
+    #drawer .contents {
+        height: 0;
+        padding: 0 20px;
+        box-sizing: border-box;
+        width: 100%;
+        background: #FFF1D7;
+        overflow: hidden;
+        transition: all 0.4s ease;
+    }
+
+    #drawer.open .contents {
+        height: 180px;
+        padding: 20px;
+    }
+
+    .contents ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contents a {
+        font-size: 18px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .layout {
+        display: flex;
+        flex-direction: column;
+        overflow: visible;
+        padding-right: 20px
+    }
+
+    /* Move Saozi image to the top */
+    .right {
+        order: -1;
+        width: 100%;
+        margin-top: -120px;
+        padding: 0;
+        position: relative;
+        z-index: 0;
+    }
+
+    .saozi-home {
+        display: block;
+        position: relative;
+        width: 85%;
+        height: auto;
+        right: auto;
+        margin: 0 auto;
+    }
+
+    .saozi-home img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Keep navbar above image */
+    .sidebar {
+        z-index: 100;
+    }
+
+    /* Leave space for the navbar */
+    body {
+        margin-left: 0;
+        padding-top: 65px;
+    }
+
+    /* Caption visible on mobile */
+    .saozi-caption {
+        opacity: 1;
+        transform: none;
+    }
+
+    /* Hide the recipe caption on mobile */
+    .saozi-caption {
+        display: none;
+    }
+
+    /* Bring the title closer to the image */
+    .left h1 {
+        margin-bottom: 0;
+    }
+
+    .left {
+        padding-top: 0;
+        padding-left: 0;
+    }
+
+    /* Adjust the image's position */
+    .right {
+        margin-top: -130px;
+        margin-bottom: -130px;
+    }
+
+.map img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .layout {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 0 20px;
+        overflow-x: hidden;
+    }
+
+    .left, .right {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .saozi-home {
+        max-width: 100%;
+    }
+
+    .saozi-home img {
+        max-width: 100%;
+    }
+
+    .home-paragraph1 {
+        padding-bottom: 0px;
+    }
+
+    /* INFO PAGE*/
+.left:has(.shaanxi-map) {
+    order: -1;
+}
+
+#info-right {
+    order: 2;
+    padding: 0;
+}
+
+.shaanxi-map {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto 25px;
+    padding-top: 20px;
+    padding-bottom: 40px
+}
+
+    .dish h3 {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        font-size: 19px;
+        margin-bottom: 22px;
+    }
+
+    .dishes-layout #dishes-right {
+        order:0;
+        margin-top:0;
+        margin-bottom: 0;
+    }
+
+    .dishes-layout .dish img {
+        width: 85%;
+    }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucia Thomas - Initial build</title>
+          <link href="styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div class="layout dishes-layout">
+
+<div class="left" id="dishes-left">
+    <h1 class="h1-dish">popular dishes</h1>
+
+    <div class="dish">
+        <h3>Biáng Biáng Miàn (面)</h3>
+        <img src="images/BiangBiang.png" alt="Biang Biang">
+    </div>
+
+    <div class="dish">
+        <h3>Hú Là Tāng (胡辣汤)</h3>
+        <img src="images/Hulatang.png" alt="Hula tang">
+    </div>
+</div>
+
+<div class="right" id="dishes-right">
+
+    <div class="dish">
+        <h3>Guō Kuí (锅盔)</h3>
+        <img src="images/GuoKui.png" alt="Guo Kui">
+    </div>
+
+    <div class="dish">
+        <h3>Ròu Jiā Mó (肉夹馍)</h3>
+        <img src="images/RouJiaMo.png" alt="Rou Jia Mo">
+    </div>
+
+    <div class="dish">
+        <h3>Suān Tāng Shuǐjiǎo (酸汤水饺)</h3>
+        <img src="images/SuanTangShuijiao.png" alt="Suan Tang Shui Jiao">
+    </div>
+</div>
+
+<nav class="sidebar">
+
+    <div id="drawer">
+
+        <div class="nav-header">
+            <a href="index.html" class="nav-title">陝西菜</a>
+
+            <button class="controls" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="contents">
+            <ul>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="dishes.html">Dishes</a></li>
+                <li><a href="recipe.html">Recipe</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+</div>
+
+<script>
+
+$(document).ready(function() {
+
+    $(".controls").click(function() {
+
+        $("#drawer").toggleClass("open");
+
+        // Update accessibility state
+        let isOpen = $("#drawer").hasClass("open");
+
+        $(".controls").attr("aria-expanded", isOpen);
+
+    });
+
+});
+
+</script>
+
+</body>
