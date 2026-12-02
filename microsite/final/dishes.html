@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaanxi Cuisine</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+          <link href="styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div class="layout dishes-layout">
+
+        <main class="dishes-content">
+            <h1 class="h1-dish">popular dishes <img src="images/guy2.png" alt="illustration of guy holding noodles" class="guy-home"></h1>
+
+            <section class="dish">
+                <figure class="dish-image-wrap">
+                    <a class="dish-image-link" href="https://en.wikipedia.org/wiki/Biangbiang_noodles">
+                        <img src="images/BiangBiang.png" alt="Biang Biang">
+                    </a>
+                </figure>
+                <div class="dish-copy">
+                    <h2>Biáng Biáng Miàn (𰻞𰻞面)</h2>
+                    <p>Biangbiang noodles are a type of Chinese noodle originating from Shaanxi cuisine. The noodles, touted as one of the "Eight Curiosities of Shaanxi" are described as being like a belt, owing to their thickness and length. Biangbiang noodles are renowned for being written using a unique character. The character is unusually complex, with the standard variant of its traditional form containing 58 strokes.</p>
+                </div>
+            </section>
+
+            <section class="dish">
+                <figure class="dish-image-wrap">
+                    <a class="dish-image-link" href="https://en.wikipedia.org/wiki/Hulatang">
+                        <img src="images/Hulatang.png" alt="Hula tang">
+                    </a>
+                </figure>
+                <div class="dish-copy">
+                    <h2>Hú Là Tāng (胡辣汤)</h2>
+                    <p>Hulatang is a traditional Chinese spicy soup that includes cooked beef, wheat starch, and heavy amounts of pepper.</p>
+                </div>
+            </section>
+
+            <section class="dish">
+                <figure class="dish-image-wrap">
+                    <a class="dish-image-link" href="https://en.wikipedia.org/wiki/Guokui">
+                        <img src="images/GuoKui.png" alt="Guo Kui">
+                    </a>
+                </figure>
+                <div class="dish-copy">
+                    <h2>Guō Kuí (锅盔)</h2>
+                    <p>Guokui, literally "pot helmet", is a kind of bing (flatbread) made from flour originating from Shaanxi cuisine.</p>
+                </div>
+            </section>
+
+            <section class="dish">
+                <figure class="dish-image-wrap">
+                    <a class="dish-image-link" href="https://en.wikipedia.org/wiki/Roujiamo">
+                        <img src="images/RouJiaMo.png" alt="Rou Jia Mo">
+                    </a>
+                </figure>
+                <div class="dish-copy">
+                    <h2>Ròu Jiā Mó (肉夹馍)</h2>
+                    <p>Roujiamo, also known as the Chinese hamburger, is a sandwich consisting of a sliced crispy-baked flatbread stuffed with meat and vegetables</p>
+                </div>
+            </section>
+
+            <section class="dish">
+                <figure class="dish-image-wrap">
+                    <a class="dish-image-link" href="https://redhousespice.com/beef-dumplings-soup/">
+                        <img src="images/SuanTangShuijiao.png" alt="Suan Tang Shui Jiao">
+                    </a>
+                </figure>
+                <div class="dish-copy">
+                    <h2>Suān Tāng Shuǐjiǎo (酸汤水饺)</h2>
+                    <p>A classic dish from Shannxi province of China, beef dumpling soup (Suan Tang Shui Jiao) showcases one of the most loved flavour combinations of the people from that region: hot & sour.</p>
+                </div>
+            </section>
+        </main>
+
+<nav class="sidebar">
+
+    <div id="drawer">
+
+        <div class="nav-header">
+            <div class="nav-brand">
+                <a href="index.html" class="nav-subtitle">Shaanxi<br>Cuisine</a>
+                <a href="index.html" class="nav-title">陝西菜</a>
+            </div>
+
+            <button class="controls" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="contents">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="dishes.html">Dishes</a></li>
+                <li><a href="recipe.html">Recipe</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+</div>
+
+<script>
+
+$(document).ready(function() {
+
+    $(".controls").click(function() {
+
+        $("#drawer").toggleClass("open");
+
+        // Update accessibility state
+        let isOpen = $("#drawer").hasClass("open");
+
+        $(".controls").attr("aria-expanded", isOpen);
+
+    });
+
+});
+
+</script>
+
+<footer class="site-footer">
+    <p>Designer: Lucia Thomas | Creative Director: Kevin Kan | WIKIPEDIA LINK | Interaction Foundations 2026</p>
+</footer>
+
+</body>

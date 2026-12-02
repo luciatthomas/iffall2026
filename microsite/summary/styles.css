@@ -1,0 +1,22 @@
+body {
+    font-family: "Instrument Sans";
+    margin: 20px auto 100px;
+    width: 70ch;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: #FFF1D7;
+    color: hsl(16, 93%, 39%);
+}
+
+.guy {
+    width: 70px;
+}
+
+@media (max-width: 850px) {
+    body {
+        width: auto;
+        margin: 20px;
+        margin-bottom: 100px;
+    }
+}

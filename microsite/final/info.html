@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaanxi Cuisine</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+          <link href="styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<div class="layout" id="layout-info">
+     <div class="left" id="info-left">
+<h1>Regional Styles <img src="images/guy1.png" alt="illustration of guy holding noodles" class="guy-home"></h1>
+<img src="images/shaanximap.png" alt="Shaanxi map" class="shaanxi-map">
+</div>
+
+<div class="right" id="info-right">
+
+    <h2>Shaanxi cuisine includes three regional styles:</h2>
+
+    <div class="home-paragraph2">
+    <p>Northern Shaanxi style is characterized by the wide use of steaming as the method of cooking. The most common meat is pork, although lamb and mutton are also popular. Beans and soups are also enjoyed by many.</p>
+    <p>Guanzhong style, which uses pork and lamb / mutton equally with heavy meaty flavors and tastes.</p>
+    <p>Hanzhong style, similar to Szechuan, is marked by spiciness.</p>
+    </div>
+
+<h2>Characteristics</h2>
+<p>Due to its geographical location between the provinces of Shanxi and Sichuan, the flavors of Shaanxi cuisine include both sour and spicy of Szechuan flavors and the salty flavors of Shanxi. Shaanxi cuisine's primary flavor profile is "fragrant spicy" (香辣).</p>
+
+<p>Shaanxi cuisine uses more noodles than other Chinese cuisines, but Shaanxi noodles are almost always thicker and longer than those of Beijing cuisine, and to a lesser degree, Shanxi cuisine, especially the Biangbiang ones.</p>
+
+<h2>Taste</h2>
+<p>The taste of Shaanxi cuisine can be quite spicy. However, this can be diluted by adding soy sauce. Many different types of meat are used in Shaanxi cuisine such as duck, lamb, chicken, and beef. Additionally, there are spiced, vegetarian dishes where no meat is included, resulting in these dishes being considerably spicier.</p>
+</div>
+</div>
+
+<nav class="sidebar">
+
+    <div id="drawer">
+
+        <div class="nav-header">
+            <div class="nav-brand">
+                <a href="index.html" class="nav-subtitle">Shaanxi<br>Cuisine</a>
+                <a href="index.html" class="nav-title">陝西菜</a>
+            </div>
+
+            <button class="controls" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="contents">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="dishes.html">Dishes</a></li>
+                <li><a href="recipe.html">Recipe</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</nav>
+
+</div>
+
+<script>
+
+$(document).ready(function() {
+
+    $(".controls").click(function() {
+
+        $("#drawer").toggleClass("open");
+
+        // Update accessibility state
+        let isOpen = $("#drawer").hasClass("open");
+
+        $(".controls").attr("aria-expanded", isOpen);
+
+    });
+
+});
+
+</script>
+
+<footer class="site-footer">
+    <p>Designer: Lucia Thomas | Creative Director: Kevin Kan | WIKIPEDIA LINK | Interaction Foundations 2026</p>
+</footer>
+
+</body>

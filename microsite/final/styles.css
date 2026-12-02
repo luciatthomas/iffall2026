@@ -1,0 +1,783 @@
+
+body {
+    font-family: "Instrument Sans";
+    margin: 0;
+    margin-left: 220px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background-color: hsl(16, 93%, 39%);
+    color:#FFF1D7;
+}
+
+body > .layout,
+body > .recipe {
+    flex: 1 0 auto;
+}
+
+
+/* NAVBAR phew */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    padding: 44px 20px 30px;
+    background: #FFF1D7;
+    z-index: 100;
+}
+
+.nav-title {
+    display: block;
+    writing-mode: vertical-rl;
+    color: #BF3707;
+    font-family: "Instrument Sans";
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    letter-spacing: 0;
+    text-decoration: none;
+    margin-bottom: 0;
+    width: 1em;
+    transform: translateX(4px);
+    
+}
+
+.nav-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    
+}
+
+.nav-subtitle {
+    display: block;
+    color: #BF3707;
+    font-family: "Instrument Sans";
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.15;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+    margin-bottom: 8px;
+    
+}
+
+.contents a:hover {
+    text-decoration: underline;
+}
+
+.contents ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contents a {
+    text-decoration: none;
+    color: #BF3707;
+    font-family: "Instrument Sans";
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.contents a:hover {
+    text-decoration: underline;
+}
+
+/* HIDE HAMBURGER ON DESKTOP */
+
+.controls {
+    display: none;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
+      width: 100%;
+    gap: 60px;
+        overflow: hidden;
+}
+
+h1 {
+    text-transform: uppercase;
+    font-size: 52px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.left {
+    grid-column: 1;
+    padding-left: 40px;
+}
+
+.right {
+    grid-column: 2;
+}
+
+.saozi-home {
+  display: inline-block;
+  width: 697px;
+  height: 704px;
+  position: relative;
+  right: -60px;
+  top: -30px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.saozi-home img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.saozi-home:hover img {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.saozi-caption {
+  display: block;
+  margin-top: 12px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(-15px);
+}
+
+.saozi-home:hover .saozi-caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+html {
+    overscroll-behavior-y: none;
+}
+
+.map img {
+    max-width: 400px;
+    overflow: hidden;
+    transition: transform 0.35s ease;
+}
+
+.map {
+    text-decoration: none;
+    color: inherit;  
+}
+
+.home-paragraph1 {
+    color: #FFF1D7;
+    font-family: "Instrument Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+    padding-bottom: 40px;
+}
+.home-paragraph2 {
+    color: #FFF1D7;
+    font-family: "Instrument Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+}
+
+p {
+    color: #FFF1D7;
+    font-family: "Instrument Sans";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+    max-width: 60ch;
+}
+
+.guy-home {
+    width: 80px;
+    height: auto;
+    vertical-align: middle;
+}
+
+
+
+.header {
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+}
+
+.header-cuisine {
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 1100px) {
+    .header {
+        white-space: normal;
+    }
+}
+
+.map:hover {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.map-caption {
+  display: block;
+  margin-top: 12px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: left;
+  opacity: 0;
+  transform: translateY(-15px);
+
+}
+
+.map:hover .map-caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.shaanxi-map {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    box-sizing: border-box;
+}
+
+#info-right {
+    padding-top: 30px;
+    padding-right: 80px;
+}
+
+.layout.dishes-layout {
+    display: block;
+    overflow: visible;
+}
+
+.dishes-content {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 32px 40px;
+}
+
+.h1-dish {
+    margin: 0 0 40px;
+    padding: 0;
+    font-size: clamp(2rem, 5vw, 52px);
+}
+
+.dish {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+    margin-bottom: 60px;
+}
+
+.dish-image-wrap {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.dish-image-link {
+    display: block;
+    width: 94%;
+    max-width: 100%;
+}
+
+.dish-image-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.35s ease;
+}
+
+.dish-copy {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    transform: none;
+    transition: none;
+}
+
+.dish-copy h2 {
+    margin: 0 0 12px;
+    font-size: 24px;
+}
+
+.dish-copy p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.dish:nth-of-type(even) .dish-image-wrap {
+    grid-column: 2;
+}
+
+.dish:nth-of-type(even) .dish-copy {
+    grid-column: 1;
+}
+
+.dish-image-link:hover img,
+.dish-image-link:focus-visible img {
+    transform: scale(1.05) rotate(3deg);
+}
+
+.dish-image-link:focus-visible {
+    outline: 3px solid #FFF1D7;
+    outline-offset: 4px;
+}
+
+.recipe-pic {
+    width:100%;
+    padding-bottom: 30px;
+  display: block;
+  margin-left: auto;
+}
+
+
+
+.recipe {
+    max-width: none;
+    margin: 0;
+    padding: 40px;
+    padding-top: 0px;
+}
+
+
+
+.recipe h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+        font-size: 52px;
+}
+
+.recipe-intro {
+    max-width: 700px;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+
+
+.box-container {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 40px;
+    margin-right: 40px;
+}
+
+.info-box {
+    flex: 1;
+    background-color: #FFF1D7;
+    padding: 15px;
+    color:#BF3707;
+}
+
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    gap: 40px;
+    align-items: start;
+}
+
+
+.ingredients {
+    position: sticky;
+    top: 30px;
+    align-self: start;
+    padding-right: 25px;
+}
+
+
+.instructions {
+    min-width: 0;
+    margin-right: 80px;
+}
+
+
+.recipe-grid h2 {
+    font-size: 2rem;
+    margin-top: 0;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 10px;
+}
+
+.recipe-grid h3 {
+    margin-top: 30px;
+    font-size: 1.25rem;
+}
+
+
+.recipe-grid ul,
+.recipe-grid ol {
+    padding-left: 20px;
+      list-style: none;
+}
+
+.recipe-grid li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+a {
+    color:#FFF1D7;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+/* MOBILE Ahhhhhhhh */
+
+@media screen and (max-width: 800px) {
+
+    .recipe {
+        padding: 20px;
+    }
+
+    .recipe h1 {
+        font-size: 2.5rem;
+    }
+
+    .recipe-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .ingredients {
+        position: relative;
+        top: auto;
+        padding-right: 0;
+    }
+
+    .box-container {
+        gap: 5px;
+    }
+
+    .info-box {
+        padding: 10px;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 800px) {
+    .recipe {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    body {
+        margin-left: 0;
+        padding-top: 75px;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    #drawer {
+        width: 100%;
+        position: relative;
+    }
+
+
+    .nav-header {
+        height: 75px;
+        padding: 10px 20px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-sizing: border-box;
+    }
+
+    .nav-title {
+        writing-mode: horizontal-tb;
+        font-size: 24px;
+        width: auto;
+        letter-spacing: 0;
+        margin: 0;
+        transform: none;
+    }
+
+    .nav-brand {
+        align-items: flex-start;
+        margin-bottom: 0;
+    }
+
+    .nav-subtitle {
+        font-size: 14px;
+        line-height: 1;
+        text-align: left;
+        margin-bottom: 4px;
+    }
+
+    #drawer button.controls {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 28px;
+        height: 21px;
+        padding: 0;
+        border: none;
+        background: none;
+        cursor: pointer;
+    }
+
+    .controls span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background: #BF3707;
+        border-radius: 2px;
+    }
+
+
+    #drawer .contents {
+        height: 0;
+        padding: 0 20px;
+        box-sizing: border-box;
+        width: 100%;
+        background: #FFF1D7;
+        overflow: hidden;
+        transition: all 0.4s ease;
+    }
+
+    #drawer.open .contents {
+        height: 180px;
+        padding: 20px;
+    }
+
+    .contents ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contents a {
+        font-size: 18px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .layout {
+        display: flex;
+        flex-direction: column;
+        overflow: visible;
+        padding-right: 20px
+    }
+
+    .right {
+        order: -1;
+        width: 100%;
+        margin-top: -120px;
+        padding: 0;
+        position: relative;
+        z-index: 0;
+    }
+
+    .saozi-home {
+        display: block;
+        position: relative;
+        width: 85%;
+        height: auto;
+        right: auto;
+        margin: 0 auto;
+    }
+
+    .saozi-home img {
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar {
+        z-index: 100;
+    }
+
+
+    body {
+        margin-left: 0;
+        padding-top: 75px;
+    }
+
+
+    .saozi-caption {
+        opacity: 1;
+        transform: none;
+    }
+
+
+    .saozi-caption {
+        display: none;
+    }
+
+
+    .left h1 {
+        margin-bottom: 0;
+    }
+
+    .header {
+        white-space: normal;
+    }
+
+    .left {
+        padding-top: 0;
+        padding-left: 0;
+    }
+
+
+    .right {
+        margin-top: -130px;
+        margin-bottom: -130px;
+    }
+
+.map img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .layout {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 0 20px;
+        overflow-x: hidden;
+    }
+
+    .left, .right {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .saozi-home {
+        max-width: 100%;
+    }
+
+    .saozi-home img {
+        max-width: 100%;
+    }
+
+    .home-paragraph1 {
+        padding-bottom: 0px;
+    }
+
+
+.left:has(.shaanxi-map) {
+    order: -1;
+}
+
+#info-right {
+    order: 2;
+    padding: 0;
+}
+
+.shaanxi-map {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+    .dishes-content {
+        padding: 24px 0;
+    }
+
+    .dish {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        margin-bottom: 40px;
+    }
+
+    .dish-image-wrap,
+    .dish:nth-of-type(even) .dish-image-wrap,
+    .dish-copy,
+    .dish:nth-of-type(even) .dish-copy {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .dish-copy h2 {
+        font-size: 20px;
+    }
+}
+
+.site-footer {
+    box-sizing: border-box;
+    width: calc(100% + 220px);
+    margin-left: -220px;
+    margin-top: 40px;
+    padding: 24px 20px 24px 240px;
+    background-color: #6D2112;
+    box-shadow: inset 0 -8px 14px rgba(0, 0, 0, 0.25);
+    color: #FFF1D7;
+    font-size: 14px;
+    text-align: center;
+}
+
+.site-footer p {
+    max-width: none;
+    margin: 0;
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: 1.6;
+}
+
+.site-footer p + p {
+    margin-top: 4px;
+}
+
+@media screen and (max-width: 768px) {
+    .site-footer {
+        width: 100%;
+        margin-left: 0;
+        padding: 24px 20px;
+        text-align: center;
+}
+}
